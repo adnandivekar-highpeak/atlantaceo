@@ -1,0 +1,160 @@
+.contact {
+    position: relative;
+
+    &-main {
+        padding-top: 100px;
+        padding-bottom: 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        @include media('<=1024px') {
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+
+        @include media('<768px') {
+            padding-top: 30px;
+            padding-bottom: 20px;
+        }
+    }
+
+    h1 {
+        text-align: center;
+        width: 100%;
+        max-width: 730px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 13px;
+    }
+
+    p {
+        text-align: center;
+        width: 100%;
+        max-width: 730px;
+        margin-left: auto;
+        margin-right: auto;
+
+        @include media('<=1024px') {
+            max-width: 550px;
+        }
+
+    }
+
+    &-form {
+        position: relative;
+        margin-top: 80px;
+        width: 100%;
+        max-width: 860px;
+
+        @include media('<=1024px') {
+            margin-top: 40px;
+        }
+
+        &-main {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-gap: 30px;
+
+            @include media('<768px') {
+                grid-template-columns: repeat(1, 1fr);
+                grid-gap: 20px;
+            }
+
+            div[data-class="wpcf7cf_group"] {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                grid-gap: 30px;
+
+                @include media('<768px') {
+                    grid-template-columns: repeat(1, 1fr);
+                    grid-gap: 20px;
+                }
+            }
+
+            .submit,
+            .field-last,
+            [data-class="wpcf7cf_group"] {
+                grid-column-start: 1;
+                grid-column-end: 3;
+
+                @include media('<768px') {
+                    grid-column-start: auto;
+                    grid-column-end: auto;
+                }
+            }
+
+            label {
+                display: none;
+            }
+
+            br {
+                display: none;
+            }
+
+            input,
+            textarea,
+            select {
+                margin: 0;
+                border: solid 1px #d5d5d5;
+                background-color: #fff;
+                width: 100%;
+                font-size: 14px;
+                font-weight: normal;
+                font-stretch: normal;
+                font-style: normal;
+                line-height: normal;
+                letter-spacing: normal;
+                color: #000;
+
+                &::placeholder {
+                    font-size: 14px;
+                    font-weight: normal;
+                    font-stretch: normal;
+                    font-style: normal;
+                    line-height: normal;
+                    letter-spacing: normal;
+                    color: #646464;
+                    transition: .34s cubic-bezier(0.215, 0.610, 0.355, 1.000);
+                }
+
+                &:focus,
+                &:active {
+                    border-color: $orange;
+                    color: #000;
+
+                    &::placeholder {
+                        opacity: 0;
+                    }
+                }
+
+                &[type="submit"] {
+                    display: flex;
+                    width: fit-content;
+                    margin-left: auto;
+                    margin-right: auto;
+                    border:none;
+                    background: $orange!important;
+                    box-shadow: none;
+                    font-size: 16px;
+                    font-weight: 500;
+                    font-stretch: normal;
+                    font-style: normal;
+                    line-height: normal;
+                    letter-spacing: normal;
+                    text-align: center;
+                    color: #fff!important;
+                    padding: 10px 70px;
+
+                    &:hover {
+                        background: #000!important;
+                    }
+                }
+            }
+
+            select {
+                color: #646464;
+            }
+        }
+    }
+}

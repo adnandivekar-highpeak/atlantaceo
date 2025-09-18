@@ -1,0 +1,18 @@
+.companiespart {
+    position: relative;
+    padding-bottom: 30px;
+
+    img {
+        width: 200px;
+        filter: contrast(0);
+        height: 90px;
+        object-position: center;
+        object-fit: contain;
+
+        @include media('<=1024px') {
+            width: 100%;
+            height: auto;
+        }
+    }
+    
+}

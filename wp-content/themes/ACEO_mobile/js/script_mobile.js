@@ -1,0 +1,55 @@
+$(document).ready(function() {
+    inline_svgs();
+    
+    $('.eq_h').matchHeight();
+
+
+    $("#menu").mmenu({
+        slidingSubmenus: true,
+        offCanvas: {
+            position: "top",
+            zposition: "front"
+        }
+    }, {
+        clone: true
+    });
+
+
+    $('.lnk_lightbox').magnificPopup({
+        type: 'inline',
+        removalDelay: 500, 
+        callbacks: {
+            beforeOpen: function() {
+                this.st.mainClass = this.st.el.attr('data-effect');
+            }
+        },
+        midClick: true
+    });    
+});
+
+
+// Utils ------------------------------------------------------------------------------------------------------
+function inline_svgs() {
+    jQuery('img.svg_inline').each(function() {
+        var $img = jQuery(this);
+        var imgID = $img.attr('id');
+        var imgClass = $img.attr('class');
+        var imgURL = $img.attr('src');
+
+        jQuery.get(imgURL, function(data) {
+            var $svg = jQuery(data).find('svg');
+
+            if (typeof imgID !== 'undefined') {
+                $svg = $svg.attr('id', imgID);
+            }
+            if (typeof imgClass !== 'undefined') {
+                $svg = $svg.attr('class', imgClass + ' replaced-svg');
+            }
+
+            $svg = $svg.removeAttr('xmlns:a');
+
+            $img.replaceWith($svg);
+
+        }, 'xml');
+    });
+}

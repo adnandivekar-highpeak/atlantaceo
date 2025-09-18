@@ -1,0 +1,451 @@
+/* ------------------------------------------------------------------------------------------------ */
+
+
+/*  DOM  */
+
+
+/* ------------------------------------------------------------------------------------------------ */
+
+*::selection {
+    color: #fff;
+    background: #0b2341;
+}
+*::-moz-selection {
+    color: #fff;
+    background: #0b2341;
+}
+*::-webkit-selection {
+    color: #fff;
+    background: #0b2341;
+}
+::-webkit-input-placeholder {
+    color: #fff;
+}
+:-moz-placeholder {
+    color: #fff;
+}
+::-moz-placeholder {
+    color: #fff;
+}
+:-ms-input-placeholder {
+    color: #fff;
+}
+*,
+*:after,
+*:before {
+    -webkit-box-sizing: border-box;
+       -moz-box-sizing: border-box;
+            box-sizing: border-box;
+}
+body {
+    font-family: 'Roboto', 'Trebuchet MS', Arial, 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', Tahoma, sans-serif;
+    font-size: 18px;
+    line-height: 30px;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    color: #fff;
+    background-color: #2a2a2a;
+}
+table {
+    font-family: 'Roboto', 'Trebuchet MS', Arial, 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', Tahoma, sans-serif;
+    font-size: 18px;
+    line-height: 30px;
+    color: #fff;
+}
+div,
+form {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+p {
+    margin: 0 0 21px 0;
+    text-align: left;
+}
+a {
+    text-decoration: none;
+    color: #dea800;
+    outline: none;
+}
+a:active,
+a:focus {
+    color: #dea800;
+}
+a:hover {
+    color: #dea800;
+}
+a:focus,
+input:focus,
+select:focus,
+textarea:focus,
+select:focus,
+span:focus {
+    outline: none;
+}
+h1 {
+    font-family: 'Roboto', Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    line-height: 34px;
+    margin: 0;
+    padding: 0;
+}
+h2 {
+    font-family: 'Roboto', Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+    line-height: 22px;
+    margin: 0;
+    padding: 0;
+}
+h3 {
+    font-family: 'Roboto', Georgia, serif;
+    font-size: 15px;
+    font-weight: normal;
+    line-height: 20px;
+    margin: 0;
+    padding: 0;
+}
+hr {
+    margin: 12px 0;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #fff;
+}
+input[type='text'],
+input[type='email'],
+input[type='password'],
+select,
+textarea {
+    font: 16px 'Roboto', 'Trebuchet MS', Arial, 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', Tahoma, sans-serif;
+    -webkit-box-sizing: border-box;
+       -moz-box-sizing: border-box;
+            box-sizing: border-box;
+    margin: 10px 0;
+    padding: 14px 17px;
+    -webkit-transition: all .1s ease;
+       -moz-transition: all .1s ease;
+        -ms-transition: all .1s ease;
+         -o-transition: all .1s ease;
+            transition: all .1s ease;
+    color: #173065;
+    border: 1px solid #b3b4b5;
+    -webkit-border-radius: 10px;
+    -khtml-border-radius: 10px;
+       -moz-border-radius: 10px;
+            border-radius: 10px;
+    background-color: transparent;
+}
+input[type='text']:focus,
+input[type='email']:focus,
+input[type='password']:focus,
+select:focus,
+textarea:focus {
+    color: #173065;
+    border: 1px solid #666;
+}
+input[type='submit'],
+input[type='button'] {
+    font: 23px/23px 'Roboto', 'Trebuchet MS', Arial, 'Lucida Grande', 'Lucida Sans Unicode', 'Lucida Sans', Tahoma, sans-serif;
+    display: inline-block;
+    -webkit-box-sizing: border-box;
+       -moz-box-sizing: border-box;
+            box-sizing: border-box;
+    margin: 6px 0;
+    padding: 13px 29px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    border: none;
+    -webkit-border-radius: 10px;
+    -khtml-border-radius: 10px;
+       -moz-border-radius: 10px;
+            border-radius: 10px;
+    background: #f29322;
+}
+
+/* ------------------------------------------------------------------------------------------------ */
+
+
+/*  Util  */
+
+
+/* ------------------------------------------------------------------------------------------------ */
+
+.clear {
+    clear: both;
+}
+.clearfix:after,
+.clearfix:before {
+    display: table;
+    content: '';
+}
+.clearfix:after {
+    clear: both;
+}
+.clearfix {
+    zoom: 1;
+}
+​ .centered {
+    text-align: center;
+}
+.t_align_l {
+    text-align: left;
+}
+.t_align_r {
+    text-align: right;
+}
+.pull_l {
+    float: left !important;
+}
+.pull_r {
+    float: right !important;
+}
+.alignright {
+    float: right;
+    margin: 6px 0 20px 30px;
+}
+.alignleft {
+    float: left;
+    margin: 6px 30px 20px 0;
+}
+.aligncenter {
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+}
+.hidden {
+    display: none;
+}
+.wrapper {
+    clear: both;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+a.btn {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 18px;
+    display: inline-block;
+    padding: 9px 21px 12px;
+    text-align: center;
+    color: #fff;
+    -webkit-border-radius: 50px;
+    -khtml-border-radius: 50px;
+       -moz-border-radius: 50px;
+            border-radius: 50px;
+    background: #e0ac00;
+    background:    -moz-linear-gradient(top, #e0ac00 0%, #dca200 100%);
+    background: -webkit-linear-gradient(top, #e0ac00 0%, #dca200 100%);
+    background:         linear-gradient(to bottom, #e0ac00 0%, #dca200 100%);
+    -webkit-box-shadow: 0 1px 0 0 rgba(0, 0, 0, .15);
+       -moz-box-shadow: 0 1px 0 0 rgba(0, 0, 0, .15);
+            box-shadow: 0 1px 0 0 rgba(0, 0, 0, .15);
+
+    filter: progid: DXImageTransform.Microsoft.gradient( startColorstr='#e0ac00', endColorstr='#dca200', GradientType=0);
+}
+
+/* ------------------------------------------------------------------------------------------------ */
+
+
+/*  Content  */
+
+
+/* ------------------------------------------------------------------------------------------------ */
+
+main {
+    width: 100%;
+    background-color: #201a09;
+}
+
+/* ------------------------------------------------------------------------------------------------ */
+
+header {
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 24px;
+    position: relative;
+    padding: 22px 44px 34px;
+    -webkit-transition: all .12s ease;
+       -moz-transition: all .12s ease;
+        -ms-transition: all .12s ease;
+         -o-transition: all .12s ease;
+            transition: all .12s ease;
+    color: #fff;
+    border-bottom: 1px solid #635f53;
+    background-image: url(../img/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: 50% 100%;
+    -webkit-background-size: cover;
+       -moz-background-size: cover;
+         -o-background-size: cover;
+            background-size: cover;
+}
+header nav {
+    display: none;
+}
+#logo {
+    display: block;
+    overflow: hidden;
+    width: 282px;
+    height: 76px;
+    margin: 0 auto 23%;
+    -webkit-transition: all .12s ease;
+       -moz-transition: all .12s ease;
+        -ms-transition: all .12s ease;
+         -o-transition: all .12s ease;
+            transition: all .12s ease;
+    text-indent: -9999px;
+    background-image: url(../img/logo.png);
+    background-size: 100% auto;
+}
+#menu_toggle {
+    position: absolute;
+    z-index: 1;
+    top: 43px;
+    right: 22px;
+    display: block;
+    width: 44px;
+    height: 45px;
+    padding: 16px 7px 7px;
+}
+#menu_toggle span {
+    position: relative;
+    display: block;
+    width: 30px;
+    height: 3px;
+    background-color: #fff;
+}
+#menu_toggle span:before {
+    position: absolute;
+    top: -9px;
+    left: 0;
+    display: block;
+    width: 30px;
+    height: 3px;
+    content: '';
+    background-color: #fff;
+}
+#menu_toggle span:after {
+    position: absolute;
+    top: 9px;
+    left: 0;
+    display: block;
+    width: 30px;
+    height: 3px;
+    content: '';
+    background-color: #fff;
+}
+#play_btn {
+    display: block;
+    width: 67px;
+    height: 67px;
+    margin: 0 0 6.9% 0;
+    -webkit-transition: all .12s ease;
+       -moz-transition: all .12s ease;
+        -ms-transition: all .12s ease;
+         -o-transition: all .12s ease;
+            transition: all .12s ease;
+    background-image: url(../img/ico_play.svg);
+    background-size: 67px 67px;
+}
+header h1 {
+    font-size: 36px;
+    font-weight: 300;
+    line-height: 36px;
+    margin: 0 0 25px 0;
+    color: #dea900;
+}
+header p {
+    font-size: 24px;
+    font-weight: 300;
+    line-height: 26px;
+    margin: 0 0 25px 0;
+}
+
+/* ------------------------------------------------------------------------------------------------ */
+
+section.area_home {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 24px;
+    padding: 34px 44px;
+    -webkit-transition: all .12s ease;
+       -moz-transition: all .12s ease;
+        -ms-transition: all .12s ease;
+         -o-transition: all .12s ease;
+            transition: all .12s ease;
+    border-bottom: 1px solid #635f53;
+}
+section.area_home .ico {
+    max-width: 46px;
+    margin: 0 0 17px 0;
+    -webkit-transition: all .12s ease;
+       -moz-transition: all .12s ease;
+        -ms-transition: all .12s ease;
+         -o-transition: all .12s ease;
+            transition: all .12s ease;
+}
+section.area_home .svg_inline path {
+    fill: #e0ac00 !important;
+}
+section.area_home h2 {
+    font-size: 20px;
+    font-weight: 300;
+    margin: 0 0 17px 0;
+}
+section.area_home p {
+    margin: 0 0 14px 0;
+}
+
+/* ------------------------------------------------------------------------------------------------ */
+
+footer {
+    padding: 34px 44px;
+    -webkit-transition: all .12s ease;
+       -moz-transition: all .12s ease;
+        -ms-transition: all .12s ease;
+         -o-transition: all .12s ease;
+            transition: all .12s ease;
+    background-color: #000;
+}
+#partner_logos img {
+    width: auto;
+    height: 80px;
+}
+footer h1 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 16px;
+    margin: 0 0 29px 0;
+}
+#partner_logos img {
+    margin: 0 35px 30px 0;
+    -webkit-transition: all .32s ease;
+       -moz-transition: all .32s ease;
+        -ms-transition: all .32s ease;
+         -o-transition: all .32s ease;
+            transition: all .32s ease;
+         opacity: .33;
+    -moz-opacity: .33;
+    -khtml-opacity: .33;
+
+    -ms-filter: 'progid:DXImageTransform.Microsoft.Alpha(Opacity=33)';
+        filter: alpha(opacity=33);
+}
+#partner_logos img:hover {
+         opacity: 1;
+    -moz-opacity: 1;
+    -khtml-opacity: 1;
+
+    -ms-filter: 'progid:DXImageTransform.Microsoft.Alpha(Opacity=1)';
+        filter: alpha(opacity=1);
+}
+#copyright {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    margin: 0;
+    color: #777;
+}

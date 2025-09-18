@@ -1,0 +1,20 @@
+gitignore# WordPress core
+wp-admin/
+wp-includes/
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+*.log
+
+# Vendor stuff
+node_modules/
+vendor/
+
+# WP content uploads (optional: keep out large media)
+wp-content/uploads/
+
+# Updraft backups
+wp-content/updraft/
+
+nul

@@ -1,0 +1,102 @@
+.footer {
+    position: relative;
+    background-color: #000;
+    padding: 30px 0;
+
+    @include media('<768px') {
+        padding-top: 30px;
+        padding-bottom: 55px;
+    }
+
+    .wrapp {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        @include media('<768px') {
+            flex-direction: column;
+            justify-content: center;
+        }
+    }
+
+    &-copy {
+        width: 36%;
+        color: $gray;
+        font-size: 12px;
+        line-height: 1.2;
+        min-width: inherit;
+        
+        @include media('<768px') {
+            width: 100%;
+            min-width: 100%;
+            max-width: 100%;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        a {
+            position: relative;
+            z-index: 1;
+            font-size: 12px;
+            line-height: 1.2;
+            color: $orange;
+
+            &:before {
+                content: "";
+                width: 0;
+                height: 1px;
+                background-color: $orange;
+                position: absolute;
+                right: 0;
+                bottom: -2px;
+                transition: .34s;
+            }
+
+            &:hover {
+
+                &:before {
+                    width: 100%;
+                    left: 0;
+                    right: auto;
+                }
+            }
+        }
+    }
+
+    &-logo {
+        opacity: .5;
+    }
+
+    &-contact {
+        position: relative;
+        width: 36%;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+
+        @include media('<768px') {
+            width: 100%;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        @include media('<320px') {
+            flex-direction: column;
+        }
+
+        &-phone {
+            margin-right: 22px;
+            color: $gray;
+            font-size: 14px;
+
+            @include media('<320px') {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+
+            &:hover {
+                color: $orange;
+            }
+        }
+    }
+}

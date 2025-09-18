@@ -1,0 +1,41 @@
+$gray:#989898;
+$orange: #DFAC00;
+$para: #666666;
+$d8: #D8D8D8;
+$brownish-grey: #676767;
+$very-light-pink: #d3d3d3;
+$difff: #e6e6e6;
+
+$hamburger-padding-x: 0;
+$hamburger-padding-y: 0;
+$hamburger-layer-width: 20px;
+$hamburger-layer-height: 1px;
+$hamburger-layer-spacing: 6px;
+$hamburger-layer-color: #fff;
+$hamburger-hover-opacity: 1;
+
+@import '~photoswipe/dist/photoswipe';
+@import '~photoswipe/dist/default-skin/default-skin';
+@import '~hamburgers/_sass/hamburgers/hamburgers';
+@import '~include-media/dist/include-media';
+@import '~swiper/swiper';
+
+@import 'components/old';
+@import 'components/general';
+@import 'components/header';
+@import 'components/footer';
+
+@import 'components/newspart';
+@import 'components/companiespart';
+@import 'components/hero';
+
+@import 'pages/home';
+@import 'pages/about';
+@import 'pages/events';
+@import 'pages/contact';
+@import 'pages/errorpage';
+@import 'pages/simplepage';
+@import 'pages/membership';
+@import 'pages/partners';
+@import 'pages/articles';
+@import 'pages/article';
